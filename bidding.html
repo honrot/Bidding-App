@@ -1,0 +1,37 @@
+<!-- user1BidInput, user2BidInput (input fields)
+user1BidButton, user2BidButton (buttons)
+resetButton (button)
+user1Bid, user2Bid, highestBidder (display spans/divs) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidding App</title>
+</head>
+<body>
+    <div>
+            <h1>Bidding App</h1>
+        <div>
+            <label for="user1BidInput">User 1 Bid:</label>
+            <input type="number" id="user1BidInput" placeholder="Enter your bid">
+            <button id="user1BidButton">Submit Bid</button>
+        </div>
+        <div>
+            <label for="user2BidInput">User 2 Bid:</label>
+            <input type="number" id="user2BidInput" placeholder="Enter your bid">
+            <button id="user2BidButton">Submit Bid</button>
+        </div>
+        <div>
+            <button id="resetButton">Reset Bids</button>
+        </div>
+        <div>
+            <h2>Current Bids</h2>
+            <p id="user1Bid">User 1 Bid: $0</p>
+            <p id="user2Bid">User 2 Bid: $0</p>
+            <p id="highestBidder">No bids yet</p>
+        </div>
+    </div>
+    <script src="biddingApp.js"></script>
+</body>
+</html>
